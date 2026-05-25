@@ -19,7 +19,7 @@ Config.Jobs = {
         Rooms = {101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 201, 202, 203, 204, 205, 206, 207,
                  208, 209, 210, 211, 212, 213, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 401,
                  402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 501, 502, 503, 504, 505, 506, 507, 508,
-                 509, 510, 511, 512, 513},
+                 509, 510, 511, 512, 513 , 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613},
 
         stashes = {
             ['opium_room_101'] = {
@@ -666,6 +666,136 @@ Config.Jobs = {
                 Label = 'Opium Nights Penthouse 513',
                 locations = {{
                     Coords = vector4(-721.96, -2317.65, 65.79, 265.84),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_601'] = {
+                Label = 'Opium Nights Zimmer 601',
+                locations = {{
+                    Coords = vector4(-695.06, -2266.89, 74.56, 95.05),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_602'] = {
+                Label = 'Opium Nights Zimmer 602',
+                locations = {{
+                    Coords = vector4(-693.64, -2251.5, 74.56, 267.57),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_603'] = {
+                Label = 'Opium Nights Zimmer 603',
+                locations = {{
+                    Coords = vector4(-685.33, -2266.92, 74.56, 89.7),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_604'] = {
+                Label = 'Opium Nights Zimmer 604',
+                locations = {{
+                    Coords = vector4(-683.93, -2251.44, 74.56, 274.57),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_605'] = {
+                Label = 'Opium Nights Zimmer 605',
+                locations = {{
+                    Coords = vector4(-675.61, -2267.02, 74.56, 94.98),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_606'] = {
+                Label = 'Opium Nights Zimmer 606',
+                locations = {{
+                    Coords = vector4(-674.25, -2251.56, 74.57, 271.93),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_607'] = {
+                Label = 'Opium Nights Zimmer 607',
+                locations = {{
+                    Coords = vector4(-747.14, -2266.92, 74.56, 94.88),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_608'] = {
+                Label = 'Opium Nights Zimmer 608',
+                locations = {{
+                    Coords = vector4(-745.74, -2251.45, 74.56, 270.74),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_609'] = {
+                Label = 'Opium Nights Zimmer 609',
+                locations = {{
+                    Coords = vector4(-756.8, -2267.11, 74.56, 92.7),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_610'] = {
+                Label = 'Opium Nights Zimmer 610',
+                locations = {{
+                    Coords = vector4(-755.54, -2251.44, 74.56, 266.64),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_611'] = {
+                Label = 'Opium Nights Zimmer 611',
+                locations = {{
+                    Coords = vector4(-766.49, -2266.79, 74.56, 101.94),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_612'] = {
+                Label = 'Opium Nights Zimmer 612',
+                locations = {{
+                    Coords = vector4(-765.09, -2251.68, 74.56, 272.19),
+                    Width = 2,
+                    Height = 2
+                }},
+                Slots = 50,
+                MaxWeight = 250000
+            },
+            ['opium_room_613'] = {
+                Label = 'Opium Nights Penthouse 613',
+                locations = {{
+                    Coords = vector4(-721.96, -2317.65, 74.55, 265.84),
                     Width = 2,
                     Height = 2
                 }},

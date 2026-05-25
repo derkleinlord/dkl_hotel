@@ -42,7 +42,7 @@ local function openReceptionMenu(jobName)
                 description = 'Gib eine gültige Zimmernummer ein, z. B. 101',
                 required = true,
                 min = 101,
-                max = 513
+                max = 613
             }
         })
 
